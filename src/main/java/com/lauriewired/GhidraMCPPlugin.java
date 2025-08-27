@@ -1,5 +1,6 @@
 package com.lauriewired;
 
+
 import ghidra.framework.plugintool.Plugin;
 import ghidra.framework.plugintool.PluginTool;
 import ghidra.program.model.address.Address;
